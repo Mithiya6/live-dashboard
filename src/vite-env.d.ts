@@ -5,7 +5,7 @@ interface ImportMetaEnv {
   readonly VITE_BUFFER_SIZE?: string
   readonly VITE_FLUSH_MS?: string
   readonly VITE_MOCK_RATE?: string
-  readonly VITE_MOCK_DROP_MS?: string
+  readonly VITE_MOCK_DROPS?: string
 }
 
 interface ImportMeta {
